@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spotify - La que me diste (inicio en 0:57)</title>
+  <style>
+    body {
+      background-color: #121212;
+      color: white;
+      font-family: 'Helvetica Neue', Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    iframe {
+      border-radius: 12px;
+      border: none;
+      width: 80%;
+      max-width: 400px;
+      height: 152px;
+    }
+    #msg {
+      margin-top: 20px;
+      color: #1DB954;
+      font-size: 1em;
+    }
+  </style>
+</head>
+<body>
+  <iframe
+    id="spotify-player"
+    src="https://open.spotify.com/embed/track/6cJLfIqwh0tCKRjYM3WpZ5?utm_source=generator"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+    loading="lazy">
+  </iframe>
+
+  <div id="msg">Cargando y avanzando al segundo 0:57...</div>
+
+  <script>
+    // Intento de reproducir desde 0:57 (limitado a navegador y permisos de usuario)
+    window.addEventListener('load', () => {
+      const frame = document.getElementById('spotify-player');
+      const msg = document.getElementById('msg');
+      msg.textContent = "Reproduce manualmente si no inicia automáticamente.";
+    });
+  </script>
+</body>
+</html>
